@@ -6,16 +6,7 @@ You might also come across a bit of web development with HTML, CSS, JS, and PHP 
 
 Anyway, enough talk — here are my main projects:
 
-## [**T**iny **R**ISC **C**PU - **TRC** 🚧](https://github.com/hdLearn/trc)
-![Static Badge](https://img.shields.io/badge/vhdl-white?logo=qmk&logoColor=black) ![Static Badge](https://img.shields.io/badge/riscv-white?logo=riscv&logoColor=yellow) ![Static Badge](https://img.shields.io/badge/gnubash-white?logo=gnubash&logoColor=444444)
-
-This project is still in progress. The objective is to create a **didactic processor**. It’s inspired by RISC-V but doesn’t work like it at all. It has a fixed instruction structure with fewer instructions than **RV32I**.
-
-It’s in an **early stage** and needs a lot more work to be usable for learning how a CPU works.
-
-It’s part of a bigger project named **hdLearn**, divided into two parts: one on [GitHub](https://github.com/hdLearn) and another on [GitLab](https://gitlab.com/hdlearn).
-
-## [Code performance 🚧](https://github.com/ThibaultTostain/code_performance_comparison)
+## [Code performance](https://github.com/ThibaultTostain/code_performance_comparison)
 ![Static Badge](https://img.shields.io/badge/rust-white?logo=rust&logoColor=orange)
 ![Static Badge](https://img.shields.io/badge/c-white?logo=c&logoColor=blue)
 ![Static Badge](https://img.shields.io/badge/python-white?logo=python&logoColor=yellow)
@@ -51,6 +42,15 @@ My personal website is [https://thibaulttostain.github.io/](https://thibaulttost
 
 In 2022, with a friend, we made a bike controller to help collect data while riding. It also controlled some turn signals directly attached to your jacket. It worked really fine in the end but needed miniaturization and better design.  
 It was stopped at the end of 2022, but I plan to come back to this project soon to finish it.
+
+## [**T**iny **R**ISC **C**PU - **TRC** 🚧](https://github.com/hdLearn/trc)
+![Static Badge](https://img.shields.io/badge/vhdl-white?logo=qmk&logoColor=black) ![Static Badge](https://img.shields.io/badge/riscv-white?logo=riscv&logoColor=yellow) ![Static Badge](https://img.shields.io/badge/gnubash-white?logo=gnubash&logoColor=444444)
+
+This project is still in progress. The objective is to create a **didactic processor**. It’s inspired by RISC-V but doesn’t work like it at all. It has a fixed instruction structure with fewer instructions than **RV32I**.
+
+It’s in an **early stage** and needs a lot more work to be usable for learning how a CPU works.
+
+It’s part of a bigger project named **hdLearn**, divided into two parts: one on [GitHub](https://github.com/hdLearn) and another on [GitLab](https://gitlab.com/hdlearn).
 
 ## Other projects
 ![Static Badge](https://img.shields.io/badge/kicad-white?logo=kicad&logoColor=314CB0)
