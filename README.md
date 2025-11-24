@@ -6,6 +6,10 @@ You might also come across a bit of web development with HTML, CSS, JS, and PHP 
 
 Anyway, enough talk — here are my main projects:
 
+## [Personnal gitlab instance](https://gitlab.flimbore.org)
+
+I set up my own GitLab instance using Docker on my personal server to experiment with DevOps concepts and implement CI/CD in my projects. You can find my personnel gitlab at [https://gitlab.flimbore.org](https://gitlab.flimbore.org). However, many repositories are private and not accessible to the public.
+
 ## [Code performance](https://github.com/ThibaultTostain/code_performance_comparison)
 ![Static Badge](https://img.shields.io/badge/rust-white?logo=rust&logoColor=orange)
 ![Static Badge](https://img.shields.io/badge/c-white?logo=c&logoColor=blue)
